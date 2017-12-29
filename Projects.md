@@ -3,8 +3,10 @@
 Submit your projects here by editing this page...
 
 
-## Project name
+## Title of the Project 
 
-Project proposers names
+The names of the project proposers
 
-Project description 
+The description of the project
+
+
