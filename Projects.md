@@ -9,7 +9,7 @@
 
 ## EEG during solving cognitive problems
 
-Andrea Matić
+doc.dr.sc. Ana Sušac, Andrea Matić
 
 Analyse EEG recorded during solving cognitive problems. Determine the best method for
 analyzing spatial distribution of spectral density of power in different frequency ranges
