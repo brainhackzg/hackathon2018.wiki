@@ -1,5 +1,10 @@
 # Brainhack Zagreb 2018 Projects
 
+## [Project name]
+
+[Names of project proposers]
+
+[Short description]
 
 
 ## EEG during solving cognitive problems
