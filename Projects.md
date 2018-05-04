@@ -6,6 +6,13 @@
 
 [Short description]
 
+## Deep Learning based Automatic Brain Tumor Segmentation
+Domagoj Pluščec (FER), Tomislav Lipić (RBI)
+
+Quantitative analysis of brain MRI scans is prerequisite for analysing of 
+many neurological diseases and conditions and it relies on accurate segmentation of structures of interest.
+Our focus is segmentation of gliomas in pre-operative MRI scans and prediction of patient overall survival from pre-operative scans which are main challenges from BRATS competition. 
+Proposed tasks are evaluation of existing end-to-end segmentation pipelines based on U-Net model and to survey other deep learning based methodologies such as 3D CNN, anisotropic cascading CNN, multi-path CNN.
 
 ## EEG during solving cognitive problems
 
