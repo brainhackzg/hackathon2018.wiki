@@ -2,7 +2,7 @@
 
 
 
-## EEG DURING SOLVING COGNITIVE PROBLEMS
+## EEG during solving cognitive problems
 
 Andrea Matić
 
